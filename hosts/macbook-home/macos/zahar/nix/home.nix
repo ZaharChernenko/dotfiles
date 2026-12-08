@@ -39,7 +39,7 @@ in
       bat jq ripgrep
       cmake
 
-      nodejs_22 python313
+      nodejs_22 python314
       uv
       bash-language-server neocmakelsp pyright
       cppcheck ruff pylint
